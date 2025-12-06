@@ -1,0 +1,174 @@
+{
+  "host": "127.0.0.1",
+  "port": 8000,
+  "iterations": 10,
+  "timestamp": "2025-12-06T16:15:12.144878+00:00",
+  "summary": {
+    "total_anomalies": 10,
+    "by_type": {
+      "UNUSUAL": 10
+    }
+  },
+  "anomalies": [
+    {
+      "iteration": 1,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 363,
+      "elapsed": 0.7918529510498047,
+      "timestamp": "2025-12-06T16:15:11.157031+00:00",
+      "payload_sample": "TRACE /9zysxkAhqB~sT5Tx4TKU HTP/1.1\r\nEMruqCB1P1xx: Y8ElmZKr8vnjDy.XS~SzOhPM\r\n: n_oNN.m8Puwi9C5X9O0iO6R.Xo9\r\nRuWW: EKTZFTzIp3j5KfrRYsXCC\r\n: xHZcuI6t9LZ00Y..-mqfDVilA9vefLOnME_NepREs\r\n: KkRVrWna8aYmZGeuLDsm__sGNo_LY~4TIVS_VJn\r\ngIUcfq: gQLjIkqV18O9Q3.t\r\n9cAZK: EYx0D\r\nbaO1Vlv: Jp.k08XyxmC1zTDI2lGH_Mrv.T8TlRfjICQ1\r\nz.L: vRowWLbnIDQ7wE-Tye\r\nHost: 2c1IQd\r\n\r\n",
+      "resp_sample": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 400</p>\n        <p>Message: Bad request version ('HTP/1.1').</p>\n        <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    },
+    {
+      "iteration": 2,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 520,
+      "elapsed": 0.023770570755004883,
+      "timestamp": "2025-12-06T16:15:11.999960+00:00",
+      "payload_sample": "GET /varbvhqchoBe-8 HTTP/1.0\r\nxmDf8: mqE1-jQOu.kzRQYXk8ui6-SMCKAz-WmngCdxwsAeWy\r\n9X0tzAU~P_: v7hIqd6NX_kiUg4l4L_xs\r\n39Om19: AkUdn1-u-unnbVVRqbAASUNLIWildhd\r\njOjBkqj: g6-L9JgbSAy\r\n7iTiL3Bw5Y: mssts9wvR8vyPVhLltC\r\nHost: -RWIJRh\r\nHost \r\n\r\n",
+      "resp_sample": "HTTP/1.0 404 File not found\r\nServer: SimpleHTTP/0.6 Python/3.13.5\r\nDate: Sat, 06 Dec 2025 16:15:12 GMT\r\nConnection: close\r\nContent-Type: text/html;charset=utf-8\r\nContent-Length: 335\r\n\r\n<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 404</p>\n        <p>Message: File not found.</p>\n        <p>Error code explanation: 404 - Nothing matches the given URI.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    },
+    {
+      "iteration": 3,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 559,
+      "elapsed": 0.009177923202514648,
+      "timestamp": "2025-12-06T16:15:12.027351+00:00",
+      "payload_sample": "DELETE /WT8ovK5hoa\u0016 HTTP/1.0\r\n: bysMboWYhwlokhgwX.icrOHbifYjPHYUFXI\r\nCOP: QAx7DjA2CsKywIERIMEpNqQEBqlNWj.BT2eYXS\r\n2kXETLM0EFr: ZSz1~M-lUG61KWc13F1Ez~-MIpeXQgnw62rCJDkyD\r\np4aUIwrI: hVmos-Ppq5ByizMk-cl6rttQzH8T\r\nttXfv9wExwDk: YjsaX\r\n\r\n",
+      "resp_sample": "HTTP/1.0 501 Unsupported method ('DELETE')\r\nServer: SimpleHTTP/0.6 Python/3.13.5\r\nDate: Sat, 06 Dec 2025 16:15:12 GMT\r\nConnection: close\r\nContent-Type: text/html;charset=utf-8\r\nContent-Length: 359\r\n\r\n<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 501</p>\n        <p>Message: Unsupported method ('DELETE').</p>\n        <p>Error code explanation: 501 - Server does not support this operation.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    },
+    {
+      "iteration": 4,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 557,
+      "elapsed": 0.008994340896606445,
+      "timestamp": "2025-12-06T16:15:12.039953+00:00",
+      "payload_sample": "TRACE /YyNt HTTP/1.0\r\nn3bpCCl: yWrXy8aUeOk4i\r\naXYB7.Puf: 1s7R4M8KpeVHkh.uIo7~4WX6FuuaX1L9LoGGUszZP_j.at.enB\r\n: xXAz37YkyWDV_P81X8eo71cnvhw_.SuwzpWLw\r\nLBExpUN: Xd2NvtroSKLPLxt_hZnpqI3uJacQEvC1qGlSbZMpwwbRD\r\nqriOu: l2upF\r\nTo3: Us2yF8Dl_yW3jfnOlUDAFlC4M.1Ru2~\r\ny3s8yEH8c: AvvG9f9pNhhxw-CKAycWaSSgMSNKp67os\r\nwpjHzlZ_R~: 6_XIb5pQYbbMBAw1QkgKlnXHeLUvvAWpr1oIKFzeHoXZs\r\nm7_AE: 1RQ35a1wii6FmbPyY1g8ow0soaHO\r\nHost: v8y\r\n\r\n",
+      "resp_sample": "HTTP/1.0 501 Unsupported method ('TRACE')\r\nServer: SimpleHTTP/0.6 Python/3.13.5\r\nDate: Sat, 06 Dec 2025 16:15:12 GMT\r\nConnection: close\r\nContent-Type: text/html;charset=utf-8\r\nContent-Length: 358\r\n\r\n<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 501</p>\n        <p>Message: Unsupported method ('TRACE').</p>\n        <p>Error code explanation: 501 - Server does not support this operation.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    },
+    {
+      "iteration": 5,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 363,
+      "elapsed": 0.003590106964111328,
+      "timestamp": "2025-12-06T16:15:12.051851+00:00",
+      "payload_sample": "DELETE //jbz HTP/1.1\r\n07Tz8I8TB29: Ma7zCd3UgSvmwJCPiZidxbQI9RjzEp2wNcpNFJvHtfu\r\nHost: W47YKlh\r\n\r\n",
+      "resp_sample": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 400</p>\n        <p>Message: Bad request version ('HTP/1.1').</p>\n        <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    },
+    {
+      "iteration": 6,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 363,
+      "elapsed": 0.007060527801513672,
+      "timestamp": "2025-12-06T16:15:12.059421+00:00",
+      "payload_sample": "DELETE /-D9~Eg4m9Zl9OdoGiJ HTP/1.1\r\n: M~olEVvoJxWR09\r\nR3cKG: kDQa3YqhV7BAHqxsrSqUedLHn7bFKTftL\r\n4uVAZRXb_6ra: .2kh8OQKtLO3d.ImGsdsjKYf8zQrllXCsdE-ep5H4~\r\n: yfhAFqWxFQwOVIsZW4JVAgKh7PytdpgEZatQ_\r\n2z_Kw: uQkc9\r\nbzcf48: xeBOHtYrpRkmLuoLjPlCOG7BfgafVx7f95i-ANf_HLq\r\nggc4kNgFUc98: jvKEAvWPfMKRixEW5HqWqVQSv-o\r\nZNqLZ4dVO: ViJrRYPYtYS1iODeJ-EJoVqrG3p_~S.HJ-ZAjF9TIkbwg\r\nWwQYHX: XW14CY4XUTtRHodEGWrn0fK6Uk1L0MhEQOFk_\r\nNrVks: -jqks\r\n06a~OW1lEs: IJz0\r\nHost: ZZX\r\n\r\n",
+      "resp_sample": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 400</p>\n        <p>Message: Bad request version ('HTP/1.1').</p>\n        <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    },
+    {
+      "iteration": 7,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 362,
+      "elapsed": 0.0197298526763916,
+      "timestamp": "2025-12-06T16:15:12.070244+00:00",
+      "payload_sample": "GET //jTH7Q4HzPDhEY81jQXvFIYE77z4oQk1R7lG6qZU HTTP/2\r\n: 6wLkpIgGKCy\r\ncxxW: sAxACs2Tlr~mw4U1dH-MCrVuv8uF8HtyZsfPDR6kzva4U\r\n6EfrYT4Gb~: yfFhpbDDFE7a\r\nie2bQ: DOX9z\r\ntrjhl: A4XRK6eAO6f\r\nM.E8Ndvs: scR2EwTaqAM1Jhy40OFuJnVeC4Y50j-TCuCV70QH3Ok\r\ndsD_PA: rg~1BDZ\r\n2~YV~3P7: 2a51c3bMzVy8lcG9RhhuyGqHF9f-\r\nFyup: l\r\n-~due: KNLm6R1dGf~V95h25-L9B2f\r\nHost: 6TOMky\r\nHost \r\n\r\n",
+      "resp_sample": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 400</p>\n        <p>Message: Bad request version ('HTTP/2').</p>\n        <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    },
+    {
+      "iteration": 8,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 363,
+      "elapsed": 0.0046787261962890625,
+      "timestamp": "2025-12-06T16:15:12.093803+00:00",
+      "payload_sample": "POST /3Xra-y95HBsbjosPDmxw_2VTZIWup62u_ HTP/1.1\r\nzHQxpY1ZC0N: CG4.IdqEcxmElxwi~~RPi5QNnIN7~QcZJmDY31snVE5O\r\n-LgQx_: i7FQM7bb8C779m2sQ\r\neBqBOTF5: LIusG.mUXP2epI4fovA_Ti6XHjfcJZraNV6-LC7-\r\naOj68: 6Po~zHrUmHwUrSKyAxIlh71\r\n: Zlh5g~ON2ZJmsqv5dq4jHd2.izR_MK3LR3SQJVcOzBH\r\nzJm_gwMbZ: zj\r\nKk83: Urw482yeaePtTB3.vu-VVq2j2_MM_8R\r\nHost: R0Ud~xcDGBF90vu58\r\nContent-Length: 314\r\n\r\nõ³\nÿ¯¿Ã&Br·o)ù(>\u0002ÑP&eô².¯Ó Ý»¯´\u0016×ùyYCÆ£9ÅdY\u0003»)eiBíê;$µÁ\u0016¦\u001fÛÑ¼\u0015ó×©@ô/Á!ÒÊ#äZ5Ö\u0010ÿ¾N§Íê8+j?*È¾PCÇ_.\u0016#æ,=l£\u0004S¤ÐoWõ\u0015S|]\u0015âUîúíCRn@¾½\fïP\t+,møÓÑï©_\u0006È-¹\\×è[/\u000fI½®éiè16(é\u0000G\u001e*ýÛÖ_\bD]6kL\u0004\u0005\u0017æ!w:ÈÇzyRÑàD)$µ½Ð\"î2ÿj\u0001\u0017dÓÌ\\¯pÇ<]Ýj5HÎ)ÞØÝ\b\u0019úiý\u0003\"¤\u001eqÉS\u0019\"3Ê@Ißô\u0007\t&õI¶Y×\u0012nD\f\u001au$iÕ¯\u0014iÎéc é9Û\u001dÂÑ\u0014",
+      "resp_sample": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 400</p>\n        <p>Message: Bad request version ('HTP/1.1').</p>\n        <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    },
+    {
+      "iteration": 9,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 555,
+      "elapsed": 0.02656722068786621,
+      "timestamp": "2025-12-06T16:15:12.102955+00:00",
+      "payload_sample": "POST /.Qw HTTP/1.1\r\nmMcx1: s1Jip07Xhk_DxT8B2\r\nAf9m: usFAnDxAEt7SXFV69_XGm\r\nfdLA~pDw.5: ckLBZRq-QWRW.urMk4qIo4emYU-3pkrZeOW~seA8Cg1nWrRSi\r\n: CggX8Kgy9e\r\nlDQDuD1: E1WvyJ6o2go8-LFtpsemQy~uCtHuO_sI~Ha2.LiDhj\r\nJWLBR: a36HD\r\n: ZnxVJc-3FtrY5Dam.o0x8uKEkYuBYP\r\n: EyBYh4ZbAke9~nPIAgxDthIpZP3t_cq6n\r\nj6_MoLJ: k5p81fX_ausqOzOXKeSG\r\npfCl~xFmEU: vR\r\nCmIaO: Vrs18\r\ntsymwk: QIbayVjRD.gF7b1e6kklTo4AaS_17eUO\r\nuJvQJc: YYz_CSin0HLi-QYCOHVvp5AKWcnVE3wX5_c\r\nHost: e6cothA8D4N1\r\nContent-Length: 1265\r\n\r\n £XPmö;FHgO¼\u0010\u0013êJ6\u0000\u0014H\u0002á9jõ7QO±ÜµåjÔoYk«\u000b¾¨ÃæGòL#\u001aj2²\u0016\u0006\u001cJ\u0001\u0011\\«e+¬_\u0011`tÙµ¶!ÖD¹zPq\"ÿ\u0018øÛOø ¦XÒ  R¬6I~-6W|\u001aýIÀhÕ;Ag\u001c´&|\f3ã\tÂ¬!¿Go5öô0\béÄ\u0007îOµáìq\bðàÊ k03NzMëºá$;\u000bKc±|\nIT\u0016\u0015ãJÌ\u0012\tÍAÞ|Ö)\u0004¿\u001e\r+!0þlï)µ^ïÝr\u001bþ÷ûk\u001bMZ£\u0002\u0015nY\u0006°e6ë÷cDrõd\u0001³÷1ªÑG*;ý5þ/KªGÚ³%L½bÿ\u0010\u0004vØè¹¶1\u0005K5YÑ·\u0015 }ç¥°d÷?Ö5\u0012xl*S¾G\bÍ,\u0005}\r<á³ÂÅíè",
+      "resp_sample": "HTTP/1.0 501 Unsupported method ('POST')\r\nServer: SimpleHTTP/0.6 Python/3.13.5\r\nDate: Sat, 06 Dec 2025 16:15:12 GMT\r\nConnection: close\r\nContent-Type: text/html;charset=utf-8\r\nContent-Length: 357\r\n\r\n<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 501</p>\n        <p>Message: Unsupported method ('POST').</p>\n        <p>Error code explanation: 501 - Server does not support this operation.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    },
+    {
+      "iteration": 10,
+      "status": "UNUSUAL",
+      "error": null,
+      "resp_len": 362,
+      "elapsed": 0.0038976669311523438,
+      "timestamp": "2025-12-06T16:15:12.137436+00:00",
+      "payload_sample": "DELETE /Gktz4vBF2xzzj0WzsHSjPzc6HfQiWgnfCy HTTP/2\r\n-LBbpcfgIXK: 06~9hwGjzwCgS7zyUbUiCHH~sFRRR8_vsNyrxh29Ah\r\nYUc: gS2lWL9kudDpHEsXVhwZMRH\r\nf.eCVTwGJz9j: YkYvwQmnvupq1NXw9\r\nF5DBc: uyfBr79QAe2~Em\r\n: Tts5BCrVH.sz~79HGRE9-P-SEkxE27kpITY.2ULYyild\r\n8EU: \r\nseNcViZw8h: nfopdB8SyjMbLHQjIN4~lH8FQnQMMh1bw4OBBlWZz7LQtgn\r\niiTxDf: TasKcinOIfBEiS6dnzhTrYlxNgLFu1.7xxL\r\ncfMAa0mfZzs: PL3W_FRTRfCBN\r\n4WBf: EPy\r\n5De: K548_~vjYWPYijpPw93STFbjqZHFrw4SBtNBl5fHf\r\nRRk.QCZXQfy: Uy6XPEIPOjkGAkhSQQYUz_Ku\r\nHost: V8hB8vehJ\r\nHost \r\n\r\n",
+      "resp_sample": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 400</p>\n        <p>Message: Bad request version ('HTTP/2').</p>\n        <p>Error code explanation: 400 - Bad request syntax or unsupported method.</p>\n    </body>\n</html>\n",
+      "marker": null,
+      "enabled": {
+        "sqli": false,
+        "xss": false,
+        "long": false
+      }
+    }
+  ]
+}
